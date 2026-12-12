@@ -25,6 +25,8 @@ windowsDraws <- local({
 
 
 dateTimeVarNames <- c("dateYear", "dateWeek", "dateDay", "timeHour", "timeMinute", "timeSecond")
+# Both SVG sets use explicit line caps for invisible strokes in the
+# current renderer. Their visible geometry and labels are unchanged.
 #### Original Windows draw stream ####
 
 
