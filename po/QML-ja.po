@@ -178,7 +178,7 @@ msgstr "管理期間の終わり"
 
 msgctxt "bayesianStateSpace|"
 msgid "σ threshold"
-msgstr "σ しきい値"
+msgstr "σ 閾値"
 
 msgctxt "bayesianStateSpace|"
 msgid "Show probalistic control plot"
